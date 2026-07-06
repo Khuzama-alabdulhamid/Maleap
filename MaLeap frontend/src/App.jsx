@@ -1,13 +1,13 @@
 import { useState } from 'react';
 import { Sidebar } from './components/Sidebar';
 import { TopBar } from './components/TopBar';
-import { Dashboard } from './screens/Dashboard';
-import { MyExpenses } from './screens/MyExpenses';
-import { BehaviorAnalysis } from './screens/BehaviorAnalysis';
-import { Simulation } from './screens/Simulation';
-import { Risk } from './screens/Risk';
-import { Recommendations } from './screens/Recommendations';
-import { Settings } from './screens/Settings';
+import { Dashboard } from './Screens/Dashboard';
+import { MyExpenses } from './Screens/MyExpenses';
+import { BehaviorAnalysis } from './Screens/BehaviorAnalysis';
+import { Simulation } from './Screens/Simulation';
+import { Risk } from './Screens/Risk';
+import { Recommendations } from './Screens/Recommendations';
+import { Settings } from './Screens/Settings';
 
 export default function App() {
   const [activeScreen, setActiveScreen] = useState('dashboard');
